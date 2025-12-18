@@ -1,4 +1,4 @@
-# ASS Timer (UI + WebSocket Server) — Wiki
+# ASS Timer (UI + WebSocket Server)
 
 ASS Timer is a small Windows app that sends the current **minute-of-hour** or **second-of-minute** to **OBS Studio’s Advanced Scene Switcher (ASS)** via a **generic WebSocket** connection (**not** the OBS WebSocket protocol).
 ![UI](https://github.com/user-attachments/assets/8621477f-52e3-41c8-ad41-55864b055252)
